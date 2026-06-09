@@ -126,7 +126,7 @@ const Projects = () => {
                 transition={{ repeat: Infinity, duration: 0.8 }}
                 className="font-mono text-[7px] sm:text-[8px] tracking-[0.4em] sm:tracking-[0.6em] text-[#D4AF37] uppercase mt-8 pl-[0.4em] sm:pl-[0.6em]"
               >
-                // INITIALIZING_DETONATION_FUSE
+               
               </motion.p>
             </div>
           )}

@@ -1,12 +1,17 @@
 import { useState } from "react";
-import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  useLocation,
+} from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
 import Home from "./pages/Home";
-import Content from "./pages/content";
+import Content from "./pages/Content";
 import Skills from "./pages/Skills";
-import Experience from "./pages/Experience"; // Added
-import Education from "./pages/Education";   // Added
-import Contact from "./pages/Contact";     // Added
+import Experience from "./pages/Experience"; 
+import Education from "./pages/Education"; 
+import Contact from "./pages/Contact"; 
 import Cursor from "./component/Cursor";
 import Projects from "./pages/Projects";
 function AnimatedRoutes({ showIntro, setShowIntro }) {
@@ -23,8 +28,8 @@ function AnimatedRoutes({ showIntro, setShowIntro }) {
           <Route path="/experience" element={<Experience />} />
           <Route path="/education" element={<Education />} />
           <Route path="/contact" element={<Contact />} />
-           <Route path="/projects" element={<Projects />} />
-          {/* We can build out your customized Projects page route next! */}
+          <Route path="/projects" element={<Projects />} />
+          
         </Routes>
       )}
     </AnimatePresence>

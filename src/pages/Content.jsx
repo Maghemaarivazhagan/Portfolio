@@ -2,9 +2,7 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Navbar from "./Navbar";
 
-// =========================================================
-// PRODUCTION-SAFE IMAGE IMPORT PATH FROM SECURE SRC ASSETS
-// =========================================================
+
 import MaghemaProfile from "../assets/Maghema.jpg";
 
 const Content = () => {
@@ -13,17 +11,17 @@ const Content = () => {
   return (
     <div className="w-screen h-screen min-h-screen lg:max-h-screen overflow-x-hidden overflow-y-auto lg:overflow-hidden bg-[#090A10] text-[#F4F4F6] relative font-sans selection:bg-[#D4AF37]/20 selection:text-[#D4AF37]">
       
-      {/* Background Atmosphere */}
+     
       <div className="absolute top-1/4 right-1/4 w-[300px] h-[300px] sm:w-[500px] sm:h-[500px] bg-[#D4AF37] opacity-[0.01] blur-[100px] sm:blur-[150px] rounded-full pointer-events-none" />
       <div className="absolute inset-0 pointer-events-none opacity-[0.03] bg-[radial-gradient(#F4F4F6_1px,transparent_1px)] [background-size:40px_40px] sm:[background-size:80px_80px]" />
 
-      {/* TOP DECK TELEMETRY */}
+    
       <header className="w-full absolute lg:fixed top-0 inset-x-0 p-4 sm:p-6 md:p-10 flex justify-between items-center z-40 bg-gradient-to-b from-[#090A10] via-[#090A10]/80 to-transparent pointer-events-none">
         <span className="font-mono text-[9px] tracking-[0.4em] text-[#D4AF37] uppercase pointer-events-auto cursor-pointer">MG // INJECT STAGE</span>
         <span className="font-mono text-[9px] tracking-[0.3em] text-[#8A8C95] opacity-50 uppercase hidden sm:block">TRAJECTORY // 45°_AZIMUTH</span>
       </header>
 
-      {/* 45-DEGREE ROCKET PROPULSION ENGINE */}
+     
       <motion.div
         initial={{ x: "-20vw", y: "80vh", scale: 0.6, opacity: 0 }}
         animate={{ 
@@ -47,14 +45,14 @@ const Content = () => {
         </motion.div>
       </motion.div>
 
-      {/* MAIN CONTENT AREA */}
+    
       <motion.main 
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.2, duration: 1 }}
         className="max-w-7xl mx-auto px-4 sm:px-6 md:px-10 pt-24 sm:pt-32 pb-32 sm:pb-44 min-h-[calc(100vh-4rem)] lg:min-h-screen grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center w-full pl-0 sm:pl-4 lg:pl-12"
       >
-        {/* LEFT CANVAS */}
+     
         <div className="lg:col-span-7 order-2 lg:order-1 lg:pr-6 z-10 space-y-4 sm:space-y-6 w-full">
           <p className="font-mono text-[9px] sm:text-[10px] tracking-[0.4em] text-[#D4AF37] uppercase mb-1 sm:mb-2">// Mission Overview</p>
           <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-extralight tracking-tight leading-[1.2] lg:leading-[1.15] text-[#F4F4F6]">
@@ -67,7 +65,7 @@ const Content = () => {
             I love writing structured, scalable code and crafting smooth digital experiences across the system.
           </p>
 
-          {/* QUICK HUD METRICS FROM REAL CV (Adds instant human touch) */}
+         
           <div className="pt-4 grid grid-cols-2 gap-4 max-w-md font-mono text-[9px] text-[#8A8C95]/50 uppercase select-none">
             <div>
               <span className="text-[#D4AF37] block font-bold">// CORE_ENGINE</span>
@@ -80,7 +78,7 @@ const Content = () => {
           </div>
         </div>
 
-        {/* RIGHT OBSERVATORY */}
+       
         <div className="lg:col-span-5 flex justify-center lg:justify-end order-1 lg:order-2 z-10 w-full">
           <div className="relative w-52 h-64 sm:w-64 sm:h-80 md:w-80 md:h-[400px] flex items-center justify-center">
             <div className="absolute inset-[-16px] sm:inset-[-24px] border border-white/[0.015] rounded-full pointer-events-none" />

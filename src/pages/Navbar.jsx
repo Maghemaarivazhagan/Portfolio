@@ -6,7 +6,7 @@ const Navbar = ({ navExpanded, setNavExpanded }) => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // Maps navigation paths directly to layout names
+
   const navItems = [
     { path: "/", name: "Home" },
     { path: "/skills", name: "Things I Know" },
@@ -25,7 +25,6 @@ const Navbar = ({ navExpanded, setNavExpanded }) => {
     >
       <div className="relative flex items-center justify-center max-w-full">
         
-        {/* ACCRETION DISC SHADOWS */}
         <motion.div
           animate={{ 
             rotate: 360,
@@ -40,7 +39,7 @@ const Navbar = ({ navExpanded, setNavExpanded }) => {
           className="absolute w-14 h-14 rounded-full border border-dashed border-[#D4AF37] pointer-events-none"
         />
 
-        {/* MAIN SINGULARITY CAPSULE */}
+       
         <motion.nav 
           layout
           transition={{ duration: 0.6, ease: luxuryEase }}
@@ -53,12 +52,12 @@ const Navbar = ({ navExpanded, setNavExpanded }) => {
             }`}
         >
           
-          {/* THE HOLE TRIGGER CORE */}
+        
           <motion.div 
             layout
             onClick={(e) => {
               if (navExpanded) {
-                e.stopPropagation(); // Prevents layout bubbling
+                e.stopPropagation(); 
                 setNavExpanded(false);
               }
             }}
@@ -81,7 +80,7 @@ const Navbar = ({ navExpanded, setNavExpanded }) => {
             )}
           </motion.div>
 
-          {/* LINK ELEMENT TRACK */}
+          
           <AnimatePresence>
             {navExpanded && (
               <motion.div 
@@ -116,7 +115,7 @@ const Navbar = ({ navExpanded, setNavExpanded }) => {
 
       </div>
       
-      {/* CSS Utility to cleanly mask the inner tracker overflow bars on mobile layout views */}
+     
       <style>{`
         .scrollbar-none::-webkit-scrollbar { display: none; }
         .scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }

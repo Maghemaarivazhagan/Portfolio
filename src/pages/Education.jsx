@@ -3,9 +3,7 @@ import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import Navbar from "./Navbar";
 
-// =========================================================
-// PREMIUM STABILIZED SKETCH ENGINE WITH CONTINUOUS COMET ENERGY
-// =========================================================
+
 const RotatingCelestialSky = () => {
   const [windowSize, setWindowSize] = useState({ width: 1200, height: 800 });
 
@@ -28,14 +26,11 @@ const RotatingCelestialSky = () => {
 
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none z-0 bg-[#05060b]">
-      {/* SOLID CHALK DUST DEEP BLUR BACKGROUND LAYER */}
+
       <div className="absolute inset-0 bg-[#05060b]" />
       <div className="absolute inset-0 opacity-[0.03] bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:24px_24px]" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-white/[0.015] blur-[140px] rounded-full" />
 
-      {/* ========================================================= */}
-      {/* THE COMET ENERGY SYSTEM STREAM (HIGH KINETIC FIELDS)       */}
-      {/* ========================================================= */}
       {cometEnergyPack.map((comet) => (
         <motion.div
           key={comet.id}
@@ -58,11 +53,7 @@ const RotatingCelestialSky = () => {
         />
       ))}
 
-      {/* ========================================================= */}
-      {/* FIXED POSITION ANCHORS (BALANCED FOR ZERO OFF-SCREEN LOSS) */}
-      {/* ========================================================= */}
-
-      {/* 1. LEFT MARGIN: ORBITAL SATURN DRIFT */}
+     
       <motion.div 
         animate={{ y: [0, 14, -14, 0], x: [0, -8, 8, 0], rotate: [0, -4, 4, 0] }}
         transition={{ repeat: Infinity, duration: 14, ease: "easeInOut" }}
@@ -74,7 +65,7 @@ const RotatingCelestialSky = () => {
         </svg>
       </motion.div>
 
-      {/* 2. RIGHT MARGIN: LOCKED BIG GEOMETRIC SHARD STAR */}
+    
       <motion.div 
         animate={{ y: [0, -16, 16, 0], x: [0, 6, -6, 0], rotate: [0, 12, -12, 0] }}
         transition={{ repeat: Infinity, duration: 11, ease: "easeInOut" }}
@@ -108,16 +99,13 @@ const RotatingCelestialSky = () => {
         </svg>
       </motion.div>
 
-      {/* ========================================================= */}
-      {/* CORE REVOLUTION LAYER (FOR VELOCITY STARS SYSTEM)         */}
-      {/* ========================================================= */}
       <motion.div
         animate={{ rotate: 360 }}
         transition={{ repeat: Infinity, duration: 150, ease: "linear" }}
         style={{ position: "absolute", top: "50%", left: "50%", transformOrigin: "center center", x: "-50%", y: "-50%" }}
         className="w-[180vw] h-[180vw]"
       >
-        {/* ROTATING BACKGROUND SHARD DUST ENTITIES */}
+        
         <div className="absolute top-[24%] left-[45%] w-[12px] h-[12px] text-white/20"><svg viewBox="0 0 100 100"><path d="M50,1 L62,35 L98,35 L70,55 L81,89 L50,70 L19,89 Z" stroke="currentColor" strokeWidth="1.5" /></svg></div>
         <div className="absolute top-[48%] right-[32%] w-[14px] h-[14px] text-white/20"><svg viewBox="0 0 100 100"><path d="M50,1 L62,35 L98,35 L70,55 L81,89 L50,70 L19,89 Z" stroke="currentColor" strokeWidth="1.5" /></svg></div>
         <div className="absolute bottom-[40%] left-[34%] w-[11px] h-[11px] text-white/15"><svg viewBox="0 0 100 100"><path d="M50,1 L62,35 L98,35 L70,55 L81,89 L50,70 L19,89 Z" stroke="currentColor" strokeWidth="1.5" /></svg></div>
@@ -168,7 +156,7 @@ const Education = () => {
     <div className="w-screen h-screen min-h-screen lg:max-h-screen overflow-x-hidden overflow-y-auto lg:overflow-hidden bg-[#05060b] text-[#F4F4F6] relative font-sans p-4 sm:p-6 md:p-12 lg:px-20 lg:py-16 selection:bg-white/10 selection:text-white">
       <RotatingCelestialSky />
 
-      {/* HEADER NAVIGATION HUD GATES */}
+     
       <header className="w-full absolute lg:fixed top-0 inset-x-0 p-4 sm:p-6 md:p-10 flex justify-between items-center z-50">
         <button 
           onClick={() => navigate("/")} 
@@ -181,11 +169,11 @@ const Education = () => {
         </span>
       </header>
 
-      {/* MASTER PLATFORM STAGE CONTAINER (Strict Single-Page Viewport Lock on desktops) */}
+      
       <div className="w-full h-full min-h-[calc(100vh-4rem)] lg:min-h-0 flex flex-col justify-center items-center relative z-10 max-w-4xl mx-auto pt-16 sm:pt-20 md:pt-24 lg:pt-0 pb-12 lg:pb-0 pl-0 sm:pl-4 md:pl-8 lg:pl-16">
         <div className="w-full flex flex-col justify-between h-auto py-4">
           
-          {/* TITLE LAYER FRAME HEADER */}
+          
           <div className="mb-8 sm:mb-12 lg:mb-16 border-b border-white/[0.04] pb-4 sm:pb-6 relative">
             <div className="flex items-center gap-3 mb-2">
               <div className="w-1 h-1 bg-white/40 rounded-sm shadow-[0_0_6px_rgba(255,255,255,0.2)]" />
@@ -196,7 +184,7 @@ const Education = () => {
             </h1>
           </div>
 
-          {/* 3 COLUMN DATA ALIGNMENT STRUC */}
+        
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 md:gap-10 items-stretch w-full relative">
             {educationLedger.map((node, idx) => {
               const isHovered = hoveredIdx === idx;
@@ -212,20 +200,20 @@ const Education = () => {
                   }}
                   className="relative flex flex-col justify-between h-full p-4 transition-all duration-500 select-none cursor-default lg:cursor-none group rounded-lg border border-white/[0.01] bg-white/[0.002] md:bg-transparent"
                 >
-                  {/* DESIGN COSMETIC: METRIC GLASS NEBULAR BLUR FLUID PANEL */}
+                  
                   <div 
                     className={`absolute inset-0 bg-white/[0.01] backdrop-blur-[2px] transition-all duration-500 rounded-lg pointer-events-none -z-10 ${
                       isHovered ? "opacity-100 scale-105 border border-white/5 shadow-[0_20px_40px_rgba(0,0,0,0.4)]" : "opacity-0 md:opacity-0 scale-100 border border-transparent"
                     }`}
                   />
 
-                  {/* TACTICAL COMPASS CORNER BLUEPRINT CROSSHAIRS */}
+                 
                   <div className={`absolute top-0 left-0 w-2 h-2 border-t border-l border-white/30 transition-all duration-300 ${isHovered ? "opacity-100 scale-110" : "opacity-0"}`} />
                   <div className={`absolute top-0 right-0 w-2 h-2 border-t border-r border-white/30 transition-all duration-300 ${isHovered ? "opacity-100 scale-110" : "opacity-0"}`} />
                   <div className={`absolute bottom-0 left-0 w-2 h-2 border-b border-l border-white/30 transition-all duration-300 ${isHovered ? "opacity-100 scale-110" : "opacity-0"}`} />
                   <div className={`absolute bottom-0 right-0 w-2 h-2 border-b border-r border-white/30 transition-all duration-300 ${isHovered ? "opacity-100 scale-110" : "opacity-0"}`} />
 
-                  {/* Text Records Field Block */}
+                  
                   <div className="flex flex-col h-full justify-between gap-4">
                     <div className="pb-2 border-b border-white/[0.03]">
                       <div className="space-y-1">

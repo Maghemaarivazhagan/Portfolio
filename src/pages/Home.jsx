@@ -23,22 +23,17 @@ const Home = ({ onComplete }) => {
       }}
       className="fixed inset-0 flex flex-col items-center justify-center bg-[#090A10] z-50 select-none overflow-hidden"
     >
-      {/* Deep Nebula Ambient Glow */}
+     
       <div className="absolute w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-[#D4AF37] opacity-[0.02] blur-[100px] md:blur-[150px] rounded-full pointer-events-none" />
 
-      {/* Stellar Map Horizon Lines */}
+     
       <div className="absolute inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-white/[0.03] to-transparent top-1/2 pointer-events-none" />
       <div className="absolute inset-y-0 w-[1px] bg-gradient-to-b from-transparent via-white/[0.03] to-transparent left-1/2 pointer-events-none" />
 
-      {/* ========================================================= */}
-      {/* THE CELESTIAL ORBITING SYSTEM (NOW FULLY RESPONSIVE) */}
-      {/* ========================================================= */}
-      {/* We use scale-75 on mobile (default) and scale-100 on desktop (md:) 
-        to ensure the entire galaxy fits inside small screen viewports perfectly.
-      */}
+      
       <div className="absolute w-[320px] h-[320px] md:w-[600px] md:h-[600px] scale-75 xs:scale-90 md:scale-100 pointer-events-none flex items-center justify-center">
         
-        {/* INNER ORBIT */}
+        
         <motion.div
           animate={{ rotate: 360 }}
           transition={{ repeat: Infinity, duration: 12, ease: "linear" }}
@@ -59,7 +54,7 @@ const Home = ({ onComplete }) => {
           <div className="absolute bottom-4 left-10 md:bottom-6 md:left-16 w-2 h-2 md:w-3 md:h-3 bg-white/[0.03] border border-white/10 rounded-full" />
         </motion.div>
 
-        {/* THE OUTER ASTEROID BELT */}
+        
         <motion.div
           animate={{ rotate: 360 }}
           transition={{ repeat: Infinity, duration: 18, ease: "linear" }}
@@ -75,7 +70,7 @@ const Home = ({ onComplete }) => {
           </div>
         </motion.div>
 
-        {/* HYPER-OUTER TELEMETRY RING */}
+        
         <motion.div
           animate={{ rotate: -360 }}
           transition={{ repeat: Infinity, duration: 40, ease: "linear" }}
@@ -87,9 +82,8 @@ const Home = ({ onComplete }) => {
         </motion.div>
 
       </div>
-      {/* ========================================================= */}
+     
 
-      {/* SURREAL FLOATING ASTRONAUT */}
       <motion.div
         initial={{ y: 20, rotate: -160, opacity: 0 }}
         animate={{ 
@@ -122,34 +116,33 @@ const Home = ({ onComplete }) => {
         </svg>
       </motion.div>
 
-      {/* MAIN ALIGNMENT CORE */}
       <div className="flex flex-col items-center space-y-4 md:space-y-6 z-10 p-4">
 
-        {/* The Celestial Core System */}
+
         <div className="relative w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 flex items-center justify-center">
          
-          {/* Top Left Bracket */}
+         
           <motion.div 
             initial={{ x: 6, y: 6, opacity: 0 }}
             animate={{ x: 0, y: 0, opacity: 0.4 }}
             transition={{ duration: 1.8, ease: luxuryEase, delay: 0.2 }}
             className="absolute top-2 left-2 md:top-4 md:left-4 w-3 h-3 border-t-[0.75px] border-l-[0.75px] border-[#D4AF37]"
           />
-          {/* Top Right Bracket */}
+        
           <motion.div 
             initial={{ x: -6, y: 6, opacity: 0 }}
             animate={{ x: 0, y: 0, opacity: 0.4 }}
             transition={{ duration: 1.8, ease: luxuryEase, delay: 0.2 }}
             className="absolute top-2 right-2 md:top-4 md:right-4 w-3 h-3 border-t-[0.75px] border-r-[0.75px] border-[#D4AF37]"
           />
-          {/* Bottom Left Bracket */}
+         
           <motion.div 
             initial={{ x: 6, y: -6, opacity: 0 }}
             animate={{ x: 0, y: 0, opacity: 0.4 }}
             transition={{ duration: 1.8, ease: luxuryEase, delay: 0.2 }}
             className="absolute bottom-2 left-2 md:bottom-4 md:left-4 w-3 h-3 border-b-[0.75px] border-l-[0.75px] border-[#D4AF37]"
           />
-          {/* Bottom Right Bracket */}
+       
           <motion.div 
             initial={{ x: -6, y: -6, opacity: 0 }}
             animate={{ x: 0, y: 0, opacity: 0.4 }}
@@ -157,7 +150,7 @@ const Home = ({ onComplete }) => {
             className="absolute bottom-2 right-2 md:bottom-4 md:right-4 w-3 h-3 border-b-[0.75px] border-r-[0.75px] border-[#D4AF37]"
           />
 
-          {/* Micro Target Lock Ring */}
+       
           <svg className="absolute w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 -rotate-90 pointer-events-none" viewBox="0 0 100 100">
             <motion.circle
               cx="50"
@@ -173,13 +166,13 @@ const Home = ({ onComplete }) => {
             />
           </svg>
 
-          {/* Micro Gravitational Sub-Nodes */}
+          
           <div className="absolute inset-5 sm:inset-6 md:inset-8 pointer-events-none opacity-40">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-0.5 h-0.5 bg-white rounded-full" />
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-0.5 h-0.5 bg-white rounded-full" />
           </div>
 
-          {/* Core Brand Initials with Glitch Flare */}
+         
           <motion.span
             initial={{ opacity: 0, scale: 0.95, filter: "blur(12px)" }}
             animate={{ 
@@ -209,7 +202,7 @@ const Home = ({ onComplete }) => {
           </motion.span>
         </div>
 
-        {/* Identity Typography Header */}
+        
         <div className="overflow-hidden py-1">
           <motion.h1
             initial={{ y: "100%" }}
@@ -223,7 +216,6 @@ const Home = ({ onComplete }) => {
 
       </div>
 
-      {/* Cosmic Navigation Telemetry */}
       <div className="absolute top-4 left-4 sm:top-8 sm:left-8 md:top-16 md:left-16 pointer-events-none">
         <span className="font-mono text-[7px] sm:text-[8px] md:text-[9px] tracking-[0.4em] text-[#8A8C95] opacity-40 uppercase">
           Orbit.Alt // 13.0827° N

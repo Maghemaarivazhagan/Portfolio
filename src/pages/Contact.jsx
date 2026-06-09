@@ -3,18 +3,16 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import Navbar from "./Navbar";
 
-// =========================================================
-// PREMIUM BACKGROUND: ANIMATED HIGH-DEFINITION MILKY WAY
-// =========================================================
+
 const MilkyWayBackground = () => {
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none z-0 bg-[#05060b]">
-      {/* 1. DEEP SPACE BACKDROP & STRUCTURAL GRID */}
+    
       <div className="absolute inset-0 bg-[#05060b]" />
       <div className="absolute inset-0 opacity-[0.015] bg-[linear-gradient(to_right,#fff_1px,transparent_1px),linear-gradient(to_bottom,#fff_1px,transparent_1px)] [background-size:40px_40px]" />
       <div className="absolute inset-0 opacity-[0.03] bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]" />
       
-      {/* 2. HYPER-RADIANT GALACTIC SINGULARITY CORE */}
+      
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] h-[650px] bg-gradient-to-r from-white/[0.03] to-transparent blur-[120px] rounded-full z-10 animate-pulse" style={{ animationDuration: '8s' }} />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] bg-white/[0.02] blur-[70px] rounded-full z-10" />
 
