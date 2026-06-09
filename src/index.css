@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Master global styling layer for hardware cursor termination */
+@layer base {
+  @media (min-width: 768px) {
+    html, 
+    body, 
+    button, 
+    a, 
+    .cursor-pointer,
+    input,
+    textarea {
+      cursor: none !important;
+    }
+  }
+}
